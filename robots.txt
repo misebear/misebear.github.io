@@ -1,0 +1,2 @@
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/sitemap.xml
+Sitemap: https://misebear.github.io/jejubucketlist-app-support-site/apps/simple-compass/sitemap.xml
