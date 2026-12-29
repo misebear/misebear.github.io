@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="guide/assets/icon.png">
+<meta property="og:image" content="https://misebear.github.io/aqua/guide/assets/preview.png">
 <title>AQUA · 어항 돌봄과 백업 | Support · JejuBucketList</title>
 <meta name="description" content="AQUA 물고기 돌보기, 수조 백업·복원 및 도움말. Get support for AQUA on Android.">
 <meta name="referrer" content="no-referrer">
@@ -36,14 +38,30 @@ ol{padding-left:1.45rem}
 li{margin-bottom:.5rem}
 footer{border-top:1px solid var(--line);padding:.7rem 0 1.6rem}
 @media print{details:not([open])>*{display:block}nav{display:none}}
+
+.guides{border-block:1px solid var(--line);padding:1.1rem 0 .45rem;margin:1.4rem 0 0}
+.guides h2{margin:0;font-size:1.28rem}
+.guides h2 span{color:var(--sea);font-weight:500}
+.guides p{margin:0 0 .35rem;display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center}
+.guides p a{padding:.63rem 0}
+.guides summary span{padding-inline-start:.6em;font-weight:400}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr));gap:.5rem;margin:.5rem 0 1rem}
+.langs a{display:flex;align-items:center;min-height:3rem;border-radius:.4rem;background:#e9f2f2;padding:.65rem 1rem;line-height:1.5;text-decoration:none}
+.langs a:hover{text-decoration:underline}
+.guides :focus-visible{outline:.2rem solid var(--sea);outline-offset:.15rem}
 </style>
 </head>
 <body>
 <header><strong>JejuBucketList</strong><nav aria-label="Language"><a href="#ko">한국어</a><a href="#en" lang="en">English</a></nav></header>
 <main>
 <h1>AQUA</h1>
-<div class="label">Android · 한국어 / English</div>
+<div class="label">Android · 지원 / Support</div>
 <div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.bodeum.aqua">Google Play</a><a href="mailto:db0192a@gmail.com?subject=AQUA%20Support">문의 · Support</a></div>
+<section class="guides" aria-labelledby="first">
+<h2 id="first">수조 길잡이 <span lang="en">Aquarium guide · 1.1.0</span></h2>
+<p><a href="guide/">처음 돌보기</a> <span>·</span> <a lang="en" href="guide/en-US.html">Getting started</a></p>
+<details><summary>17개 언어 <span lang="en">All languages</span></summary><div class="langs"><a href="guide/en-US.html" hreflang="en-US" lang="en-US" dir="auto">English</a><a href="guide/" hreflang="ko-KR" lang="ko-KR" dir="auto">한국어</a><a href="guide/ja-JP.html" hreflang="ja-JP" lang="ja-JP" dir="auto">日本語</a><a href="guide/zh-TW.html" hreflang="zh-TW" lang="zh-TW" dir="auto">繁體中文</a><a href="guide/zh-CN.html" hreflang="zh-CN" lang="zh-CN" dir="auto">简体中文</a><a href="guide/es-419.html" hreflang="es-419" lang="es-419" dir="auto">Español (Latinoamérica)</a><a href="guide/es-ES.html" hreflang="es-ES" lang="es-ES" dir="auto">Español (España)</a><a href="guide/pt-BR.html" hreflang="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</a><a href="guide/fr-FR.html" hreflang="fr-FR" lang="fr-FR" dir="auto">Français</a><a href="guide/de-DE.html" hreflang="de-DE" lang="de-DE" dir="auto">Deutsch</a><a href="guide/it-IT.html" hreflang="it-IT" lang="it-IT" dir="auto">Italiano</a><a href="guide/id.html" hreflang="id" lang="id" dir="auto">Bahasa Indonesia</a><a href="guide/vi.html" hreflang="vi" lang="vi" dir="auto">Tiếng Việt</a><a href="guide/th.html" hreflang="th" lang="th" dir="auto">ไทย</a><a href="guide/tr-TR.html" hreflang="tr-TR" lang="tr-TR" dir="auto">Türkçe</a><a href="guide/hi-IN.html" hreflang="hi-IN" lang="hi-IN" dir="auto">हिन्दी</a><a href="guide/ar.html" hreflang="ar" lang="ar" dir="auto">العربية</a></div></details>
+</section>
 <article id="ko">
 <h2>어항을 돌보는 첫날</h2>
 <p>마음에 드는 물고기 한 마리를 골라 단짝으로 정해 보세요. 따라보기를 열고 12초 동안 헤엄치는 모습을 지켜본 뒤 오늘의 도장을 남길 수 있어요.</p>
